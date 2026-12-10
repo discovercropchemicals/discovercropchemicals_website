@@ -54,7 +54,7 @@ function companyProfile(): array
         'website' => SITE_URL . '/',
         'description' => 'Agricultural company supplying crop protection and plant health products to agricultural partners.',
         'location' => 'Rajkot, Gujarat, India',
-        'address' => 'Plot No. 22/A & 22/B - 1, Opp. Khodiyar Hotel, Kangashiyali, Lodhika, Rajkot, Gujarat, India',
+        'address' => 'R.S. No. 46/2, Plot No. 22/B-1 & 22/A, Opp. Khodiyar Hotel, Gondal Road, Kangashiyali, Rajkot, District Rajkot, Gujarat 360022, India',
         'telephone' => '+91 99042 41695',
         'email' => 'discovercropchemicals@gmail.com',
         'instagram' => 'https://www.instagram.com/discovercropchemicals/',

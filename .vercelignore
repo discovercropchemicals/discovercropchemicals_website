@@ -1,0 +1,3 @@
+# Prevent private PDFs from being uploaded on Vercel / Netlify deployments
+*.pdf
+*.PDF

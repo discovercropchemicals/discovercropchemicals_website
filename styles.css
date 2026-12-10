@@ -178,6 +178,9 @@ img {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
   list-style: none;
 }
 
@@ -258,6 +261,7 @@ img {
   width: 270px;
   padding: 8px;
   list-style: none;
+  margin: 0;
   background: var(--white);
   border: 1px solid var(--slate-200);
   border-radius: var(--radius-md);

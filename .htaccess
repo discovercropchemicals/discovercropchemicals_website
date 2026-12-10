@@ -1,0 +1,27 @@
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Offer the homepage as Markdown when a client explicitly requests it.
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} ^/$
+  RewriteRule ^$ home.md [END]
+  # Short, stable MCP endpoint advertised in the server card.
+  RewriteRule ^mcp/?$ mcp.php [END]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|home\.md)$">
+    Header always set Link "<https://discovercropchemicals.in/llms.txt>; rel=\"describedby\", <https://discovercropchemicals.in/home.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </FilesMatch>
+  <FilesMatch "^server-card\.json$">
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Content-Type "application/json; charset=utf-8"
+    Header always set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>

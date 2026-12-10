@@ -1,0 +1,67 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "discover-crop-chemicals",
+    "title": "Discover Crop Chemicals Website",
+    "version": "1.0.0"
+  },
+  "description": "Read-only MCP access to public company information and the Discover Crop Chemicals product catalogue.",
+  "documentationUrl": "https://discovercropchemicals.in/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": {},
+    "resources": {}
+  },
+  "tools": [
+    {
+      "name": "get_company_profile",
+      "title": "Get company profile",
+      "description": "Read public company contact, location, product categories, and service-area information.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    },
+    {
+      "name": "list_products",
+      "title": "List products",
+      "description": "List public catalogue products by brand, category, and formulation. Does not provide application advice.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["All", "Insecticides", "Fungicides", "Herbicides", "PGR"],
+            "description": "Optional product category filter."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "resources": [
+    {
+      "name": "server-card",
+      "title": "MCP Server Card",
+      "uri": "mcp://server-card.json",
+      "description": "This server's public discovery card.",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "company-profile",
+      "title": "Company profile",
+      "uri": "discover://company/profile",
+      "description": "Public business profile, contact information, and service-area summary.",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "product-catalogue",
+      "title": "Product catalogue",
+      "uri": "discover://catalog/products",
+      "description": "Public product names, categories, and formulations.",
+      "mimeType": "application/json"
+    }
+  ]
+}

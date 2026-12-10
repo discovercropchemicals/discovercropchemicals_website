@@ -1,0 +1,28 @@
+# Discover Crop Chemicals
+
+> Indian agricultural company supplying crop protection and plant health products to agricultural partners.
+
+## Key pages
+- [Home](https://discovercropchemicals.in/): https://discovercropchemicals.in/home.md
+- [About](https://discovercropchemicals.in/about.html)
+- [Our Reach](https://discovercropchemicals.in/our-reach.html)
+- [Products](https://discovercropchemicals.in/products.html)
+- [Social Media](https://discovercropchemicals.in/social-media.html)
+- [Contact](https://discovercropchemicals.in/contact.html)
+- [Terms of Use](https://discovercropchemicals.in/terms.html)
+
+## Company
+- Name: Discover Crop Chemicals
+- Location: Rajkot, Gujarat, India
+- Phone: +91 99042 41695
+- Email: discovercropchemicals@gmail.com
+- Instagram: https://www.instagram.com/discovercropchemicals/
+
+## Products and availability
+The site catalogue lists 31 products: 17 insecticides, 8 fungicides, 4 herbicides, and 2 plant growth regulators. The company reports service across India except Jammu & Kashmir, Punjab, Goa, Odisha, and Jharkhand. Product-specific availability, registrations, approved uses, and permissions may vary; confirm with the company and follow current product labels.
+
+## Machine-readable resources
+- Sitemap: https://discovercropchemicals.in/sitemap.xml
+- Markdown homepage: https://discovercropchemicals.in/home.md
+- MCP Server Card: https://discovercropchemicals.in/.well-known/mcp/server-card.json
+- MCP endpoint: https://discovercropchemicals.in/mcp

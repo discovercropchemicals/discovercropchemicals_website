@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "name": "CLEAN BOLD",
+    "category": "Insecticides",
+    "formulation": "Abamectin 1.9% EC"
+  },
+  {
+    "id": 2,
+    "name": "TESLA",
+    "category": "Insecticides",
+    "formulation": "Acetamiprid 20% SP"
+  },
+  {
+    "id": 3,
+    "name": "EXTER",
+    "category": "Insecticides",
+    "formulation": "Bifenthrin 10% EC"
+  },
+  {
+    "id": 4,
+    "name": "STRIKER",
+    "category": "Insecticides",
+    "formulation": "Cartap Hydrochloride 50% SP"
+  },
+  {
+    "id": 5,
+    "name": "VIKRANT",
+    "category": "Insecticides",
+    "formulation": "Chlorantraniliprole 0.5% + Thiamethoxam 1.0% GR"
+  },
+  {
+    "id": 6,
+    "name": "DISCOVER 505",
+    "category": "Insecticides",
+    "formulation": "Chlorpyriphos 50% + Cypermethrin 5% EC"
+  },
+  {
+    "id": 7,
+    "name": "DUSTER",
+    "category": "Insecticides",
+    "formulation": "Diafenthiuron 50% WP"
+  },
+  {
+    "id": 8,
+    "name": "DHURANDHAR",
+    "category": "Insecticides",
+    "formulation": "Emamectin Benzoate 1.9% EC"
+  },
+  {
+    "id": 9,
+    "name": "RAFEL",
+    "category": "Insecticides",
+    "formulation": "Emamectin Benzoate 5% SG"
+  },
+  {
+    "id": 10,
+    "name": "FORCE",
+    "category": "Insecticides",
+    "formulation": "Fenobucarb (BPMC) 50% EC"
+  },
+  {
+    "id": 11,
+    "name": "JACKPOT",
+    "category": "Insecticides",
+    "formulation": "Fipronil 40% + Imidacloprid 40% WG"
+  },
+  {
+    "id": 12,
+    "name": "PRIME-70",
+    "category": "Insecticides",
+    "formulation": "Imidacloprid 70% WG"
+  },
+  {
+    "id": 13,
+    "name": "LAMSTAR",
+    "category": "Insecticides",
+    "formulation": "Lambda Cyhalothrin 4.9% CS"
+  },
+  {
+    "id": 14,
+    "name": "TANDAV",
+    "category": "Insecticides",
+    "formulation": "Novaluron 5.25% + Indoxacarb 4.5% SC"
+  },
+  {
+    "id": 15,
+    "name": "ULTRA 404",
+    "category": "Insecticides",
+    "formulation": "Profenophos 40% + Cypermethrin 4% EC"
+  },
+  {
+    "id": 16,
+    "name": "KAVACH",
+    "category": "Insecticides",
+    "formulation": "Pymetrozine 50% WG"
+  },
+  {
+    "id": 17,
+    "name": "COVER 25",
+    "category": "Insecticides",
+    "formulation": "Thiamethoxam 25% WG"
+  },
+  {
+    "id": 18,
+    "name": "AZO-D",
+    "category": "Fungicides",
+    "formulation": "Azoxystrobin 23% SC"
+  },
+  {
+    "id": 19,
+    "name": "FUNGI COVER",
+    "category": "Fungicides",
+    "formulation": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC"
+  },
+  {
+    "id": 20,
+    "name": "HEXA-D",
+    "category": "Fungicides",
+    "formulation": "Hexaconazole 5% SC"
+  },
+  {
+    "id": 21,
+    "name": "TEJAS",
+    "category": "Fungicides",
+    "formulation": "Metalaxyl 8% + Mancozeb 64% WP"
+  },
+  {
+    "id": 22,
+    "name": "DEFENDER",
+    "category": "Fungicides",
+    "formulation": "Propiconazole 25% EC"
+  },
+  {
+    "id": 23,
+    "name": "SIKANDAR",
+    "category": "Fungicides",
+    "formulation": "Sulphur 40% SC"
+  },
+  {
+    "id": 24,
+    "name": "JUPITER",
+    "category": "Fungicides",
+    "formulation": "Tebuconazole 10% + Sulphur 65% WG"
+  },
+  {
+    "id": 25,
+    "name": "MERCURY",
+    "category": "Fungicides",
+    "formulation": "Tricyclazole 75% WP"
+  },
+  {
+    "id": 26,
+    "name": "RICECOVER",
+    "category": "Herbicides",
+    "formulation": "Bispyribac Sodium 10% W/V SC"
+  },
+  {
+    "id": 27,
+    "name": "RUNOUT",
+    "category": "Herbicides",
+    "formulation": "Paraquat Dichloride 24% SL"
+  },
+  {
+    "id": 28,
+    "name": "PRETIGUARD",
+    "category": "Herbicides",
+    "formulation": "Pretilachlor 50% EC"
+  },
+  {
+    "id": 29,
+    "name": "ROOTHALT",
+    "category": "Herbicides",
+    "formulation": "Pyrazosulfuron Ethyl 10% WP"
+  },
+  {
+    "id": 30,
+    "name": "GIB PLUS",
+    "category": "PGR",
+    "formulation": "Gibberellic Acid 0.001% L"
+  },
+  {
+    "id": 31,
+    "name": "NUTRITION",
+    "category": "PGR",
+    "formulation": "Gibberellic Acid 0.186% SP"
+  }
+]

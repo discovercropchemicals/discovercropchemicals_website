@@ -1345,6 +1345,13 @@ productTabs.forEach((tab) => {
 productSearch.addEventListener("input", (e) => {
   productQuery = e.target.value;
   clearSearch.style.display = productQuery ? "block" : "none";
+
+  // Text searches always start from the full catalogue, regardless of the previously selected category.
+  if (productQuery.trim()) {
+    activeCategory = "All";
+    productTabs.forEach((tab) => tab.classList.toggle("active", tab.dataset.category === "All"));
+  }
+
   renderProducts();
 });
 

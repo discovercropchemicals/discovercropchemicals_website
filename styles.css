@@ -1826,6 +1826,17 @@ img {
   box-shadow: 0 12px 26px rgba(221, 42, 123, 0.38);
 }
 
+.btn-facebook {
+  background: #1877f2;
+  color: var(--white);
+  box-shadow: 0 8px 20px rgba(24, 119, 242, 0.22);
+}
+
+.btn-facebook:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(24, 119, 242, 0.3);
+}
+
 .social-qr-wrap {
   display: flex;
   justify-content: center;
@@ -1880,6 +1891,10 @@ img {
 
 .social-pill.insta {
   background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+}
+
+.social-pill.facebook {
+  background: #1877f2;
 }
 
 .social-pill.linkedin {

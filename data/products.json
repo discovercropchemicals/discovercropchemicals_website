@@ -4,7 +4,7 @@
     "name": "CLEAN BOLD",
     "category": "Insecticides",
     "formulation": "Abamectin 1.9% EC",
-    "image": "assets/products/01-clean-bold.webp",
+    "image": "assets/products/01-clean-bold.jpg",
     "packing": "250 ml. | 500 ml. | 1 Ltr."
   },
   {
@@ -12,7 +12,7 @@
     "name": "TESLA",
     "category": "Insecticides",
     "formulation": "Acetamiprid 20% SP",
-    "image": "assets/products/02-tesla.webp",
+    "image": "assets/products/02-tesla.jpg",
     "packing": "100 gm. | 250 gm."
   },
   {
@@ -20,7 +20,7 @@
     "name": "EXTER",
     "category": "Insecticides",
     "formulation": "Bifenthrin 10% EC",
-    "image": "assets/products/03-exter.webp",
+    "image": "assets/products/03-exter.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -28,7 +28,7 @@
     "name": "STRIKER",
     "category": "Insecticides",
     "formulation": "Cartap Hydrochloride 50% SP",
-    "image": "assets/products/04-striker.webp",
+    "image": "assets/products/04-striker.jpg",
     "packing": "100 gm. | 250 gm."
   },
   {
@@ -36,7 +36,7 @@
     "name": "VIKRANT",
     "category": "Insecticides",
     "formulation": "Chlorantraniliprole 0.5% + Thiamethoxam 1.0% GR",
-    "image": "assets/products/05-vikrant.webp",
+    "image": "assets/products/05-vikrant.jpg",
     "packing": "4 kg."
   },
   {
@@ -44,7 +44,7 @@
     "name": "DISCOVER 505",
     "category": "Insecticides",
     "formulation": "Chlorpyriphos 50% + Cypermethrin 5% EC",
-    "image": "assets/products/06-discover-505.webp",
+    "image": "assets/products/06-discover-505.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -52,7 +52,7 @@
     "name": "DUSTER",
     "category": "Insecticides",
     "formulation": "Diafenthiuron 50% WP",
-    "image": "assets/products/07-duster.webp",
+    "image": "assets/products/07-duster.jpg",
     "packing": "100 gm. | 250 gm."
   },
   {
@@ -60,7 +60,7 @@
     "name": "DHURANDHAR",
     "category": "Insecticides",
     "formulation": "Emamectin Benzoate 1.9% EC",
-    "image": "assets/products/08-dhurandhar.webp",
+    "image": "assets/products/08-dhurandhar.jpg",
     "packing": "250 ml. | 500 ml. | 1 Ltr."
   },
   {
@@ -68,7 +68,7 @@
     "name": "RAFEL",
     "category": "Insecticides",
     "formulation": "Emamectin Benzoate 5% SG",
-    "image": "assets/products/09-rafel.webp",
+    "image": "assets/products/09-rafel.jpg",
     "packing": "100 gm. | 250 gm. | 500 gm."
   },
   {
@@ -76,7 +76,7 @@
     "name": "FORCE",
     "category": "Insecticides",
     "formulation": "Fenobucarb (BPMC) 50% EC",
-    "image": "assets/products/10-force.webp",
+    "image": "assets/products/10-force.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -84,7 +84,7 @@
     "name": "JACKPOT",
     "category": "Insecticides",
     "formulation": "Fipronil 40% + Imidacloprid 40% WG",
-    "image": "assets/products/11-jackpot.webp",
+    "image": "assets/products/11-jackpot.jpg",
     "packing": "40 gm. | 100 gm."
   },
   {
@@ -92,7 +92,7 @@
     "name": "PRIME-70",
     "category": "Insecticides",
     "formulation": "Imidacloprid 70% WG",
-    "image": "assets/products/12-prime-70.webp",
+    "image": "assets/products/12-prime-70.jpg",
     "packing": "50 gm. | 100 gm."
   },
   {
@@ -100,7 +100,7 @@
     "name": "LAMSTAR",
     "category": "Insecticides",
     "formulation": "Lambda Cyhalothrin 4.9% CS",
-    "image": "assets/products/13-lamstar.webp",
+    "image": "assets/products/13-lamstar.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -108,7 +108,7 @@
     "name": "TANDAV",
     "category": "Insecticides",
     "formulation": "Novaluron 5.25% + Indoxacarb 4.5% SC",
-    "image": "assets/products/14-tandav.webp",
+    "image": "assets/products/14-tandav.jpg",
     "packing": "250 ml. | 500 ml."
   },
   {
@@ -116,7 +116,7 @@
     "name": "ULTRA 404",
     "category": "Insecticides",
     "formulation": "Profenophos 40% + Cypermethrin 4% EC",
-    "image": "assets/products/15-ultra-404.webp",
+    "image": "assets/products/15-ultra-404.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -124,7 +124,7 @@
     "name": "KAVACH",
     "category": "Insecticides",
     "formulation": "Pymetrozine 50% WG",
-    "image": "assets/products/16-kavach.webp",
+    "image": "assets/products/16-kavach.jpg",
     "packing": "120 gm. | 250 gm."
   },
   {
@@ -132,7 +132,7 @@
     "name": "COVER 25",
     "category": "Insecticides",
     "formulation": "Thiamethoxam 25% WG",
-    "image": "assets/products/17-cover-25.webp",
+    "image": "assets/products/17-cover-25.jpg",
     "packing": "100 gm. | 250 gm. | 500 gm."
   },
   {
@@ -140,7 +140,7 @@
     "name": "AZO-D",
     "category": "Fungicides",
     "formulation": "Azoxystrobin 23% SC",
-    "image": "assets/products/18-azo-d.webp",
+    "image": "assets/products/18-azo-d.jpg",
     "packing": "100 ml. | 250 ml."
   },
   {
@@ -148,7 +148,7 @@
     "name": "FUNGI COVER",
     "category": "Fungicides",
     "formulation": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
-    "image": "assets/products/19-fungi-cover.webp",
+    "image": "assets/products/19-fungi-cover.jpg",
     "packing": "100 ml. | 250 ml."
   },
   {
@@ -156,7 +156,7 @@
     "name": "HEXA-D",
     "category": "Fungicides",
     "formulation": "Hexaconazole 5% SC",
-    "image": "assets/products/20-hexa-d.webp",
+    "image": "assets/products/20-hexa-d.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -164,7 +164,7 @@
     "name": "TEJAS",
     "category": "Fungicides",
     "formulation": "Metalaxyl 8% + Mancozeb 64% WP",
-    "image": "assets/products/21-tejas.webp",
+    "image": "assets/products/21-tejas.jpg",
     "packing": "500 gm. | 1 Kg."
   },
   {
@@ -172,7 +172,7 @@
     "name": "DEFENDER",
     "category": "Fungicides",
     "formulation": "Propiconazole 25% EC",
-    "image": "assets/products/22-defender.webp",
+    "image": "assets/products/22-defender.jpg",
     "packing": "250 ml. | 500 ml."
   },
   {
@@ -180,7 +180,7 @@
     "name": "SIKANDAR",
     "category": "Fungicides",
     "formulation": "Sulphur 40% SC",
-    "image": "assets/products/23-sikandar.webp",
+    "image": "assets/products/23-sikandar.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -188,7 +188,7 @@
     "name": "JUPITER",
     "category": "Fungicides",
     "formulation": "Tebuconazole 10% + Sulphur 65% WG",
-    "image": "assets/products/24-jupiter.webp",
+    "image": "assets/products/24-jupiter.jpg",
     "packing": "250 gm. | 500 gm."
   },
   {
@@ -196,7 +196,7 @@
     "name": "MERCURY",
     "category": "Fungicides",
     "formulation": "Tricyclazole 75% WP",
-    "image": "assets/products/25-mercury.webp",
+    "image": "assets/products/25-mercury.jpg",
     "packing": "120 gm."
   },
   {
@@ -204,7 +204,7 @@
     "name": "RICECOVER",
     "category": "Herbicides",
     "formulation": "Bispyribac Sodium 10% W/V SC",
-    "image": "assets/products/26-ricecover.webp",
+    "image": "assets/products/26-ricecover.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -212,7 +212,7 @@
     "name": "RUNOUT",
     "category": "Herbicides",
     "formulation": "Paraquat Dichloride 24% SL",
-    "image": "assets/products/27-runout.webp",
+    "image": "assets/products/27-runout.jpg",
     "packing": "500 ml. | 1 Ltr. | 5 Ltr. | 20 Ltr."
   },
   {
@@ -220,7 +220,7 @@
     "name": "PRETIGUARD",
     "category": "Herbicides",
     "formulation": "Pretilachlor 50% EC",
-    "image": "assets/products/28-pretiguard.webp",
+    "image": "assets/products/28-pretiguard.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -228,7 +228,7 @@
     "name": "ROOTHALT",
     "category": "Herbicides",
     "formulation": "Pyrazosulfuron Ethyl 10% WP",
-    "image": "assets/products/29-roothalt.webp",
+    "image": "assets/products/29-roothalt.jpg",
     "packing": "80 gm."
   },
   {
@@ -236,7 +236,7 @@
     "name": "GIB PLUS",
     "category": "PGR",
     "formulation": "Gibberellic Acid 0.001% L",
-    "image": "assets/products/30-gib-plus.webp",
+    "image": "assets/products/30-gib-plus.jpg",
     "packing": "500 ml. | 1 Ltr."
   },
   {
@@ -244,7 +244,7 @@
     "name": "NUTRITION",
     "category": "PGR",
     "formulation": "Gibberellic Acid 0.186% SP",
-    "image": "assets/products/31-nutrition.webp",
+    "image": "assets/products/31-nutrition.jpg",
     "packing": "100 gm."
   },
   {
@@ -252,7 +252,7 @@
     "name": "MICRO-71",
     "category": "Herbicides",
     "formulation": "Ammonium Salt of Glyphosate 71% SG",
-    "image": "assets/products/32-micro-71.jpeg",
+    "image": "assets/products/32-micro-71.jpg",
     "packing": "100 gm."
   },
   {
@@ -260,7 +260,7 @@
     "name": "MAGIC+",
     "category": "Fungicides",
     "formulation": "Carbendazim 12% + Mancozeb 63% WP",
-    "image": "assets/products/33-magic.jpeg",
+    "image": "assets/products/33-magic.jpg",
     "packing": "500 gm."
   },
   {
@@ -268,7 +268,7 @@
     "name": "SHAKTIMAN",
     "category": "Insecticides",
     "formulation": "Chlorantraniliprole 0.4% GR",
-    "image": "assets/products/34-shaktiman.jpeg",
+    "image": "assets/products/34-shaktiman.jpg",
     "packing": "4 kg."
   },
   {
@@ -276,7 +276,7 @@
     "name": "DISCO",
     "category": "Fungicides",
     "formulation": "Thiophanate Methyl 70% WP",
-    "image": "assets/products/35-disco.jpeg",
+    "image": "assets/products/35-disco.jpg",
     "packing": "500 gm."
   },
   {
@@ -284,7 +284,7 @@
     "name": "FINISHER",
     "category": "Herbicides",
     "formulation": "Metribuzin 70% WP",
-    "image": "assets/products/36-finisher.jpeg",
+    "image": "assets/products/36-finisher.jpg",
     "packing": "250 gm."
   },
   {
@@ -292,7 +292,7 @@
     "name": "ALTROZ",
     "category": "Herbicides",
     "formulation": "Atrazine 50% WP",
-    "image": "assets/products/37-altroz.jpeg",
+    "image": "assets/products/37-altroz.jpg",
     "packing": "500 gm."
   },
   {
@@ -300,7 +300,7 @@
     "name": "BLUE STAR",
     "category": "Fungicides",
     "formulation": "Copper Oxychloride 50% WG",
-    "image": "assets/products/38-blue-star.jpeg",
+    "image": "assets/products/38-blue-star.jpg",
     "packing": "500 gm."
   },
   {
@@ -308,7 +308,7 @@
     "name": "CALERIO",
     "category": "Fungicides",
     "formulation": "Carbendazim 50% WP",
-    "image": "assets/products/39-calerio.jpeg",
+    "image": "assets/products/39-calerio.jpg",
     "packing": "500 gm."
   },
   {
@@ -316,7 +316,7 @@
     "name": "SULPHUR-D",
     "category": "Fungicides",
     "formulation": "Sulphur 80% WDG",
-    "image": "assets/products/40-sulphur-d.jpeg",
+    "image": "assets/products/40-sulphur-d.jpg",
     "packing": "3 kg."
   },
   {
@@ -324,7 +324,7 @@
     "name": "MAGESTIC",
     "category": "Fungicides",
     "formulation": "Mancozeb 75% WP",
-    "image": "assets/products/41-magestic.jpeg",
+    "image": "assets/products/41-magestic.jpg",
     "packing": "500 gm."
   },
   {
@@ -332,7 +332,7 @@
     "name": "SINGHAM",
     "category": "Herbicides",
     "formulation": "Tembotrione 34.4% SC",
-    "image": "assets/products/42-singham.jpeg",
+    "image": "assets/products/42-singham.jpg",
     "packing": "115 ml."
   },
   {
@@ -340,7 +340,7 @@
     "name": "SECURE",
     "category": "Fungicides",
     "formulation": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
-    "image": "assets/products/43-secure.jpeg",
+    "image": "assets/products/43-secure.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -348,7 +348,7 @@
     "name": "DRAGON",
     "category": "Fungicides",
     "formulation": "Tebuconazole 50% + Trifloxystrobin 25% WG",
-    "image": "assets/products/44-dragon.jpeg",
+    "image": "assets/products/44-dragon.jpg",
     "packing": "100 gm."
   },
   {
@@ -356,7 +356,7 @@
     "name": "ARENA",
     "category": "Insecticides",
     "formulation": "Indoxacarb 14.5% + Acetamiprid 7.7% SC",
-    "image": "assets/products/45-arena.jpeg",
+    "image": "assets/products/45-arena.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -364,7 +364,7 @@
     "name": "NUTRI PLUS",
     "category": "PGR",
     "formulation": "Nitrobenzene 20% EW",
-    "image": "assets/products/46-nutri-plus.jpeg",
+    "image": "assets/products/46-nutri-plus.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -372,7 +372,7 @@
     "name": "STROM",
     "category": "Herbicides",
     "formulation": "2,4-D Amine Salt 58% SL",
-    "image": "assets/products/47-strom.jpeg",
+    "image": "assets/products/47-strom.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -380,7 +380,7 @@
     "name": "BOUNCER",
     "category": "Herbicides",
     "formulation": "Pendimethalin 30% EC",
-    "image": "assets/products/48-bouncer.jpeg",
+    "image": "assets/products/48-bouncer.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -388,7 +388,7 @@
     "name": "SULTAN",
     "category": "PGR",
     "formulation": "Paclobutrazol 23% SC",
-    "image": "assets/products/49-sultan.jpeg",
+    "image": "assets/products/49-sultan.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -396,7 +396,7 @@
     "name": "LOCKDOWN",
     "category": "PGR",
     "formulation": "Paclobutrazol 40% SC",
-    "image": "assets/products/50-lockdown.jpeg",
+    "image": "assets/products/50-lockdown.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -404,7 +404,7 @@
     "name": "THUNDER",
     "category": "Insecticides",
     "formulation": "Thiamethoxam 12.6% + Lambda Cyhalothrin 9.5% ZC",
-    "image": "assets/products/51-thunder.jpeg",
+    "image": "assets/products/51-thunder.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -412,7 +412,7 @@
     "name": "IMPACT",
     "category": "Insecticides",
     "formulation": "Imidacloprid 30.5% SC",
-    "image": "assets/products/52-impact.jpeg",
+    "image": "assets/products/52-impact.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -420,7 +420,7 @@
     "name": "VIBRIO",
     "category": "Fungicides",
     "formulation": "Validamycin 3% L",
-    "image": "assets/products/53-vibrio.jpeg",
+    "image": "assets/products/53-vibrio.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -428,7 +428,7 @@
     "name": "MAJOR",
     "category": "Insecticides",
     "formulation": "Imidacloprid 17.8% SL",
-    "image": "assets/products/54-major.jpeg",
+    "image": "assets/products/54-major.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -436,7 +436,7 @@
     "name": "DHANUSH",
     "category": "Insecticides",
     "formulation": "Chlorantraniliprole 18.5% SC",
-    "image": "assets/products/55-dhanush.jpeg",
+    "image": "assets/products/55-dhanush.jpg",
     "packing": "150 ml."
   },
   {
@@ -444,7 +444,7 @@
     "name": "WINNER",
     "category": "Insecticides",
     "formulation": "Azadirachtin 1% (10,000 ppm min.) EC",
-    "image": "assets/products/56-winner.jpeg",
+    "image": "assets/products/56-winner.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -452,7 +452,7 @@
     "name": "SAMRAT",
     "category": "Insecticides",
     "formulation": "Chlorantraniliprole 9.3% + Lambda-cyhalothrin 4.6% ZC",
-    "image": "assets/products/57-samrat.jpeg",
+    "image": "assets/products/57-samrat.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -460,7 +460,7 @@
     "name": "TWINSTAR",
     "category": "Insecticides",
     "formulation": "Dinotefuran 15% + Pymetrozine 45% WG",
-    "image": "assets/products/58-twinstar.jpeg",
+    "image": "assets/products/58-twinstar.jpg",
     "packing": "250 gm."
   },
   {
@@ -468,7 +468,7 @@
     "name": "CROWN",
     "category": "Insecticides",
     "formulation": "Dinotefuran 20% SG",
-    "image": "assets/products/59-crown.jpeg",
+    "image": "assets/products/59-crown.jpg",
     "packing": "250 gm."
   },
   {
@@ -476,7 +476,7 @@
     "name": "GOLDI",
     "category": "Herbicides",
     "formulation": "Oxyfluorfen 23.5% EC",
-    "image": "assets/products/60-goldi.jpeg",
+    "image": "assets/products/60-goldi.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -484,7 +484,7 @@
     "name": "TARGO",
     "category": "Herbicides",
     "formulation": "Quizalofop-ethyl 10% EC",
-    "image": "assets/products/61-targo.jpeg",
+    "image": "assets/products/61-targo.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -492,7 +492,7 @@
     "name": "GLOSTER",
     "category": "Insecticides",
     "formulation": "Chlorpyrifos 50% EC",
-    "image": "assets/products/62-gloster.jpeg",
+    "image": "assets/products/62-gloster.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -500,7 +500,7 @@
     "name": "RANGER",
     "category": "Insecticides",
     "formulation": "Tolfenpyrad 15% EC",
-    "image": "assets/products/63-ranger.jpeg",
+    "image": "assets/products/63-ranger.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -508,7 +508,7 @@
     "name": "GLY ZONE",
     "category": "Herbicides",
     "formulation": "Glyphosate 41% SL",
-    "image": "assets/products/64-gly-zone.jpeg",
+    "image": "assets/products/64-gly-zone.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -516,7 +516,7 @@
     "name": "SPARROW",
     "category": "Insecticides",
     "formulation": "Diafenthiuron 47.8% SC",
-    "image": "assets/products/65-sparrow.jpeg",
+    "image": "assets/products/65-sparrow.jpg",
     "packing": "1 Ltr."
   },
   {
@@ -524,7 +524,7 @@
     "name": "U-TURN",
     "category": "Herbicides",
     "formulation": "Glufosinate Ammonium 13.5% SL",
-    "image": "assets/products/66-u-turn.jpeg",
+    "image": "assets/products/66-u-turn.jpg",
     "packing": "1 Ltr."
   }
 ]

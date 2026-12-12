@@ -11,7 +11,7 @@ Discover Crop Chemicals is an agricultural company based in Rajkot, Gujarat, Ind
 - Terms of use: https://discovercropchemicals.in/terms.html
 
 ## Product categories
-The catalogue lists 31 formulations: 17 insecticides, 8 fungicides, 4 herbicides, and 2 plant growth regulators. Product-specific approvals, availability, approved uses, and permissions can vary. Follow the current product label and applicable rules; contact the company to confirm details.
+The catalogue lists 66 formulations: 30 insecticides, 17 fungicides, 14 herbicides, and 5 plant growth regulators. Product-specific approvals, availability, approved uses, and permissions can vary. Follow the current product label and applicable rules; contact the company to confirm details.
 
 ## Availability
 The company reports service across India except Jammu & Kashmir, Punjab, Goa, Odisha, and Jharkhand. Confirm product-specific availability and permissions with the company.

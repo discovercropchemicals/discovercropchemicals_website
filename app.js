@@ -2,7 +2,7 @@ const WHATSAPP_NUMBER = "919904241695";
 const COMPANY_EMAIL = "discovercropchemicals@gmail.com";
 
 const PRODUCTS = [
-  // ==================== INSECTICIDES (1 - 17) ====================
+  // Existing product entries: Insecticides (1–17)
   {
     id: 1,
     brand: "CLEAN BOLD",
@@ -327,7 +327,7 @@ const PRODUCTS = [
     ]
   },
 
-  // ==================== FUNGICIDES (18 - 25) ====================
+  // Existing product entries: Fungicides (18–25)
   {
     id: 18,
     brand: "AZO-D",
@@ -481,7 +481,7 @@ const PRODUCTS = [
     ]
   },
 
-  // ==================== HERBICIDES (26 - 29) ====================
+  // Existing product entries: Herbicides (26–29)
   {
     id: 26,
     brand: "RICECOVER",
@@ -559,7 +559,7 @@ const PRODUCTS = [
     ]
   },
 
-  // ==================== PLANT GROWTH REGULATORS - PGR (30 - 31) ====================
+  // Existing product entries: Plant Growth Regulators (30–31)
   {
     id: 30,
     brand: "GIB PLUS",
@@ -597,6 +597,532 @@ const PRODUCTS = [
       "Significantly reduces square, flower, and young fruit shedding.",
       "Boosts marketable yield, fruit luster, and cotton fiber strength."
     ]
+  },
+  // New products added from the product images provided.
+  {
+    "id": 32,
+    "brand": "MICRO-71",
+    "category": "Herbicides",
+    "technical": "Ammonium Salt of Glyphosate 71% SG",
+    "dose": "Refer to the approved product label.",
+    "packing": "100 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.28 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 33,
+    "brand": "MAGIC+",
+    "category": "Fungicides",
+    "technical": "Carbendazim 12% + Mancozeb 63% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.28 AM (2).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 34,
+    "brand": "SHAKTIMAN",
+    "category": "Insecticides",
+    "technical": "Chlorantraniliprole 0.4% GR",
+    "dose": "Refer to the approved product label.",
+    "packing": "4 kg.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.28 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 35,
+    "brand": "DISCO",
+    "category": "Fungicides",
+    "technical": "Thiophanate Methyl 70% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.29 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 36,
+    "brand": "FINISHER",
+    "category": "Herbicides",
+    "technical": "Metribuzin 70% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "250 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.29 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 37,
+    "brand": "ALTROZ",
+    "category": "Herbicides",
+    "technical": "Atrazine 50% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.30 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 38,
+    "brand": "BLUE STAR",
+    "category": "Fungicides",
+    "technical": "Copper Oxychloride 50% WG",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.30 AM (2).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 39,
+    "brand": "CALERIO",
+    "category": "Fungicides",
+    "technical": "Carbendazim 50% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.30 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 40,
+    "brand": "SULPHUR-D",
+    "category": "Fungicides",
+    "technical": "Sulphur 80% WDG",
+    "dose": "Refer to the approved product label.",
+    "packing": "3 kg.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.31 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 41,
+    "brand": "MAGESTIC",
+    "category": "Fungicides",
+    "technical": "Mancozeb 75% WP",
+    "dose": "Refer to the approved product label.",
+    "packing": "500 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.31 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 42,
+    "brand": "SINGHAM",
+    "category": "Herbicides",
+    "technical": "Tembotrione 34.4% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "115 ml.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.32 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 43,
+    "brand": "SECURE",
+    "category": "Fungicides",
+    "technical": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.32 AM (2).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 44,
+    "brand": "DRAGON",
+    "category": "Fungicides",
+    "technical": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+    "dose": "Refer to the approved product label.",
+    "packing": "100 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.32 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 45,
+    "brand": "ARENA",
+    "category": "Insecticides",
+    "technical": "Indoxacarb 14.5% + Acetamiprid 7.7% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.33 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 46,
+    "brand": "NUTRI PLUS",
+    "category": "PGR",
+    "technical": "Nitrobenzene 20% EW",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.33 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 47,
+    "brand": "STROM",
+    "category": "Herbicides",
+    "technical": "2,4-D Amine Salt 58% SL",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.34 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 48,
+    "brand": "BOUNCER",
+    "category": "Herbicides",
+    "technical": "Pendimethalin 30% EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.34 AM (2).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 49,
+    "brand": "SULTAN",
+    "category": "PGR",
+    "technical": "Paclobutrazol 23% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.35 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 50,
+    "brand": "LOCKDOWN",
+    "category": "PGR",
+    "technical": "Paclobutrazol 40% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.35 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 51,
+    "brand": "THUNDER",
+    "category": "Insecticides",
+    "technical": "Thiamethoxam 12.6% + Lambda Cyhalothrin 9.5% ZC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.36 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 52,
+    "brand": "IMPACT",
+    "category": "Insecticides",
+    "technical": "Imidacloprid 30.5% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.37 AM (2).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 53,
+    "brand": "VIBRIO",
+    "category": "Fungicides",
+    "technical": "Validamycin 3% L",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.38 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 54,
+    "brand": "MAJOR",
+    "category": "Insecticides",
+    "technical": "Imidacloprid 17.8% SL",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.38 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 55,
+    "brand": "DHANUSH",
+    "category": "Insecticides",
+    "technical": "Chlorantraniliprole 18.5% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "150 ml.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.39 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 56,
+    "brand": "WINNER",
+    "category": "Insecticides",
+    "technical": "Azadirachtin 1% (10,000 ppm min.) EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.39 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 57,
+    "brand": "SAMRAT",
+    "category": "Insecticides",
+    "technical": "Chlorantraniliprole 9.3% + Lambda-cyhalothrin 4.6% ZC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.40 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 58,
+    "brand": "TWINSTAR",
+    "category": "Insecticides",
+    "technical": "Dinotefuran 15% + Pymetrozine 45% WG",
+    "dose": "Refer to the approved product label.",
+    "packing": "250 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.43 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 59,
+    "brand": "CROWN",
+    "category": "Insecticides",
+    "technical": "Dinotefuran 20% SG",
+    "dose": "Refer to the approved product label.",
+    "packing": "250 gm.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.43 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 60,
+    "brand": "GOLDI",
+    "category": "Herbicides",
+    "technical": "Oxyfluorfen 23.5% EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.47 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 61,
+    "brand": "TARGO",
+    "category": "Herbicides",
+    "technical": "Quizalofop-ethyl 10% EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.48 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 62,
+    "brand": "GLOSTER",
+    "category": "Insecticides",
+    "technical": "Chlorpyrifos 50% EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.49 AM (1).jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 63,
+    "brand": "RANGER",
+    "category": "Insecticides",
+    "technical": "Tolfenpyrad 15% EC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.49 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 64,
+    "brand": "GLY ZONE",
+    "category": "Herbicides",
+    "technical": "Glyphosate 41% SL",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.53 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 65,
+    "brand": "SPARROW",
+    "category": "Insecticides",
+    "technical": "Diafenthiuron 47.8% SC",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.57 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
+  },
+  {
+    "id": 66,
+    "brand": "U-TURN",
+    "category": "Herbicides",
+    "technical": "Glufosinate Ammonium 13.5% SL",
+    "dose": "Refer to the approved product label.",
+    "packing": "1 Ltr.",
+    "image": "assets/products/WhatsApp Image 2026-12-12 at 11.32.58 AM.jpeg",
+    "modeOfAction": "See the approved product label for product-specific information.",
+    "crops": [],
+    "targetType": "Product information",
+    "targets": [],
+    "application": "Use only as directed on the approved product label. Confirm approved crop uses, permissions, and availability with the company.",
+    "benefits": []
   }
 ];
 
@@ -644,7 +1170,7 @@ function renderProducts() {
       <div class="empty-state">
         <h3>No matching formulations found</h3>
         <p style="color:var(--slate-500); margin:8px 0 18px;">Try searching by brand name, technical ingredient, crop (e.g., Cotton, Paddy), or pest/disease.</p>
-        <button class="btn btn-outline btn-sm" id="resetCatalogBtn">Show All 31 Products</button>
+        <button class="btn btn-outline btn-sm" id="resetCatalogBtn">Show All 66 Products</button>
       </div>
     `;
     document.getElementById("resetCatalogBtn")?.addEventListener("click", () => {
@@ -745,15 +1271,15 @@ function openProductModal(productId) {
           <strong>Mode of Action:</strong> ${p.modeOfAction}
         </div>
 
-        <div class="agro-section">
+        ${p.crops.length ? `<div class="agro-section">
           <span class="agro-label">Targeted Crops</span>
           <div class="tag-cloud">${cropTags}</div>
-        </div>
+        </div>` : ""}
 
-        <div class="agro-section">
+        ${p.targets.length ? `<div class="agro-section">
           <span class="agro-label">${p.targetType}</span>
           <div class="tag-cloud">${targetTags}</div>
-        </div>
+        </div>` : ""}
 
         <div class="prod-specs" style="grid-template-columns: 1fr 1fr; gap:12px; padding:14px; margin-bottom:16px;">
           <div>
@@ -770,12 +1296,12 @@ function openProductModal(productId) {
           </div>
         </div>
 
-        <div class="agro-section" style="margin-bottom:0;">
+        ${p.benefits.length ? `<div class="agro-section" style="margin-bottom:0;">
           <span class="agro-label">Key Features &amp; Farmer Benefits</span>
           <ul class="benefits-list">
             ${benefitItems}
           </ul>
-        </div>
+        </div>` : ""}
       </div>
     </div>
   `;

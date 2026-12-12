@@ -19,7 +19,7 @@
 - Instagram: https://www.instagram.com/discovercropchemicals/
 
 ## Products and availability
-The site catalogue lists 31 products: 17 insecticides, 8 fungicides, 4 herbicides, and 2 plant growth regulators. The company reports service across India except Jammu & Kashmir, Punjab, Goa, Odisha, and Jharkhand. Product-specific availability, registrations, approved uses, and permissions may vary; confirm with the company and follow current product labels.
+The site catalogue lists 66 products: 30 insecticides, 17 fungicides, 14 herbicides, and 5 plant growth regulators. The company reports service across India except Jammu & Kashmir, Punjab, Goa, Odisha, and Jharkhand. Product-specific availability, registrations, approved uses, and permissions may vary; confirm with the company and follow current product labels.
 
 ## Machine-readable resources
 - Sitemap: https://discovercropchemicals.in/sitemap.xml

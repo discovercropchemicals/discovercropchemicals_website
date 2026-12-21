@@ -676,6 +676,7 @@ img {
   margin: 0 auto 52px;
 }
 
+.section-header h1,
 .section-header h2 {
   font-size: clamp(1.9rem, 3.2vw, 2.6rem);
   font-weight: 800;
@@ -1796,6 +1797,7 @@ img {
   align-items: center;
 }
 
+.social-copy h1,
 .social-copy h2 {
   font-size: clamp(1.9rem, 3.2vw, 2.55rem);
   font-weight: 800;

@@ -1,6 +1,48 @@
 const WHATSAPP_NUMBER = "919904241695";
 const COMPANY_EMAIL = "discovercropchemicals@gmail.com";
 
+// Expose read-only catalogue tools to browsers implementing the WebMCP API.
+function registerWebMcpTools() {
+  const modelContext = navigator.modelContext;
+  if (!modelContext || typeof modelContext.registerTool !== "function") return;
+
+  try {
+    modelContext.registerTool("get_company_profile", {
+      description: "Get public contact and location details for Discover Crop Chemicals.",
+      inputSchema: { type: "object", properties: {}, additionalProperties: false },
+      execute: async () => ({
+        name: "Discover Crop Chemicals",
+        location: "Rajkot, Gujarat, India",
+        telephone: "+91 99042 41695",
+        email: COMPANY_EMAIL,
+        about: "about.html",
+        contact: "contact.html",
+        terms: "terms.html"
+      })
+    });
+    modelContext.registerTool("search_products", {
+      description: "Search the public product catalogue by brand, formulation, or category. Does not provide application advice.",
+      inputSchema: {
+        type: "object",
+        properties: { query: { type: "string", description: "Brand, formulation, or category to find." } },
+        required: ["query"],
+        additionalProperties: false
+      },
+      execute: async ({ query }) => {
+        const term = String(query || "").trim().toLowerCase();
+        if (!term) return [];
+        return PRODUCTS.filter((product) =>
+          [product.brand, product.technical, product.category].some((value) => value.toLowerCase().includes(term))
+        ).map(({ brand, technical, category, packing }) => ({ brand, technical, category, packing }));
+      }
+    });
+  } catch (error) {
+    console.warn("WebMCP tool registration failed.", error);
+  }
+}
+
+registerWebMcpTools();
+
 const PRODUCTS = [
   // Existing product entries: Insecticides (1–17)
   {

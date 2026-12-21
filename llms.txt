@@ -7,6 +7,7 @@
 - [About](https://discovercropchemicals.in/about.html)
 - [Our Reach](https://discovercropchemicals.in/our-reach.html)
 - [Products](https://discovercropchemicals.in/products.html)
+- [Product catalogue (Markdown)](https://discovercropchemicals.in/products.md)
 - [Social Media](https://discovercropchemicals.in/social-media.html)
 - [Contact](https://discovercropchemicals.in/contact.html)
 - [Terms of Use](https://discovercropchemicals.in/terms.html)
@@ -27,3 +28,7 @@ The site catalogue lists 66 products: 30 insecticides, 17 fungicides, 14 herbici
 - Markdown homepage: https://discovercropchemicals.in/home.md
 - MCP Server Card: https://discovercropchemicals.in/.well-known/mcp/server-card.json
 - MCP endpoint: https://discovercropchemicals.in/mcp
+
+
+## Product information and safety
+Product brand names and formulations on this site are catalogue information, not a substitute for approved product labels or local professional guidance. The website does not establish a product's registration, approved crop use, dose, safety, or availability. Confirm current details with the company and follow the approved label and applicable rules.

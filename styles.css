@@ -1342,6 +1342,35 @@ img {
   gap: 24px;
 }
 
+.catalog-text {
+  margin-top: 28px;
+  padding: 18px 20px;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  color: var(--slate-700);
+}
+
+.catalog-text summary {
+  color: var(--navy-900);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.catalog-text h2 {
+  margin: 20px 0 8px;
+  font-size: 1.05rem;
+}
+
+.catalog-text ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.catalog-text li {
+  margin: 5px 0;
+}
+
 .product-card {
   background: var(--white);
   border: 1px solid var(--slate-200);
